@@ -41,5 +41,8 @@ desktop.ini
 *.log
 TP3_Complexit*/data/*_[2468]000.bin
 
+# Generated TP4 benchmark inputs
+TP4_algoDeTri/data/*.txt
+TP4_algoDeTri/grandes_echelles/data/*.txt
 
 /lyna

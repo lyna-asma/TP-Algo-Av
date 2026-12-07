@@ -1,0 +1,54 @@
+============================================================================================
+RAPPORT DE MESURES EXPERIMENTALES - TP N04 : LES ALGORITHMES DE TRI (USTHB)
+============================================================================================
+
+Cas        | N         | TriBulle     | TriGnome     | TriRapide    | TriDistrib   | TriTas
+--------------------------------------------------------------------------------------------
+Trie       | 1000      | 0.5072 ms    | 0.0005 ms    | 0.5463 ms    | 0.0515 ms    | 0.0260 ms
+Trie       | 5000      | 13.0761 ms   | 0.0027 ms    | 21.7273 ms   | 0.2805 ms    | 0.1849 ms
+Trie       | 10000     | 48.0207 ms   | 0.0053 ms    | 52.0096 ms   | 0.5884 ms    | 0.3792 ms
+Trie       | 20000     | 188.7469 ms  | 0.0184 ms    | 205.7423 ms  | 1.4018 ms    | 1.0361 ms
+Trie       | 32000     | 505.1112 ms  | 0.0172 ms    | 523.7389 ms  | 1.6073 ms    | 1.4451 ms
+Trie       | 50000     | 1.170 s      | 0.0270 ms    | 1.266 s      | 3.7687 ms    | 2.2588 ms
+Trie       | 64000     | 1.951 s      | 0.0513 ms    | 2.092 s      | 3.4389 ms    | 2.9485 ms
+Trie       | 100000    | 5.103 s      | 0.0763 ms    | 5.133 s      | 4.7916 ms    | 4.5164 ms
+Trie       | 128000    | SKIP         | SKIP         | SKIP         | 5.9587 ms    | 5.8779 ms
+Trie       | 200000    | SKIP         | SKIP         | SKIP         | 9.4762 ms    | 9.6450 ms
+Trie       | 256000    | SKIP         | SKIP         | SKIP         | 12.7039 ms   | 12.9534 ms
+Trie       | 400000    | SKIP         | SKIP         | SKIP         | 21.3930 ms   | 21.2090 ms
+Trie       | 512000    | SKIP         | SKIP         | SKIP         | 27.3889 ms   | 27.3766 ms
+Trie       | 800000    | SKIP         | SKIP         | SKIP         | 43.9943 ms   | 43.8078 ms
+Trie       | 1024000   | SKIP         | SKIP         | SKIP         | 54.5516 ms   | 56.7948 ms
+Trie       | 2048000   | SKIP         | SKIP         | SKIP         | 115.1517 ms  | 135.8983 ms
+Inverse    | 1000      | 0.5823 ms    | 3.0128 ms    | 0.5596 ms    | 0.0635 ms    | 0.0320 ms
+Inverse    | 5000      | 15.0052 ms   | 72.1206 ms   | 12.2430 ms   | 0.2869 ms    | 0.1832 ms
+Inverse    | 10000     | 57.3479 ms   | 296.3678 ms  | 48.3286 ms   | 0.5297 ms    | 0.3713 ms
+Inverse    | 20000     | 232.6532 ms  | 1.160 s      | 196.3686 ms  | 1.0196 ms    | 0.8027 ms
+Inverse    | 32000     | 595.4270 ms  | 3.220 s      | 538.0124 ms  | 1.6618 ms    | 1.3669 ms
+Inverse    | 50000     | 1.482 s      | 7.227 s      | 1.232 s      | 2.5311 ms    | 2.1123 ms
+Inverse    | 64000     | 2.416 s      | 11.758 s     | 1.988 s      | 3.2585 ms    | 2.8881 ms
+Inverse    | 100000    | 5.993 s      | 30.206 s     | 4.882 s      | 5.1630 ms    | 4.4580 ms
+Inverse    | 128000    | SKIP         | SKIP         | SKIP         | 6.2692 ms    | 5.9362 ms
+Inverse    | 200000    | SKIP         | SKIP         | SKIP         | 9.7843 ms    | 9.8822 ms
+Inverse    | 256000    | SKIP         | SKIP         | SKIP         | 13.0473 ms   | 12.7273 ms
+Inverse    | 400000    | SKIP         | SKIP         | SKIP         | 21.8123 ms   | 21.5696 ms
+Inverse    | 512000    | SKIP         | SKIP         | SKIP         | 29.4789 ms   | 28.7713 ms
+Inverse    | 800000    | SKIP         | SKIP         | SKIP         | 57.5646 ms   | 46.3508 ms
+Inverse    | 1024000   | SKIP         | SKIP         | SKIP         | 56.0646 ms   | 61.7573 ms
+Inverse    | 2048000   | SKIP         | SKIP         | SKIP         | 120.0530 ms  | 131.9144 ms
+Aleatoire  | 1000      | 0.6785 ms    | 1.6129 ms    | 0.0390 ms    | 0.0837 ms    | 0.0440 ms
+Aleatoire  | 5000      | 20.2344 ms   | 37.6066 ms   | 0.3086 ms    | 0.2770 ms    | 0.2089 ms
+Aleatoire  | 10000     | 100.4403 ms  | 169.4871 ms  | 0.5956 ms    | 0.5881 ms    | 0.4354 ms
+Aleatoire  | 20000     | 464.1749 ms  | 592.1771 ms  | 1.2850 ms    | 1.0398 ms    | 1.0287 ms
+Aleatoire  | 32000     | 1.202 s      | 1.512 s      | 2.0681 ms    | 1.5671 ms    | 1.6544 ms
+Aleatoire  | 50000     | 3.120 s      | 3.787 s      | 3.2753 ms    | 2.3441 ms    | 2.5724 ms
+Aleatoire  | 64000     | 4.989 s      | 5.920 s      | 4.3130 ms    | 3.1412 ms    | 3.6521 ms
+Aleatoire  | 100000    | 12.728 s     | 14.628 s     | 6.8551 ms    | 5.2008 ms    | 6.0901 ms
+Aleatoire  | 128000    | SKIP         | SKIP         | 9.1234 ms    | 6.2851 ms    | 8.9065 ms
+Aleatoire  | 200000    | SKIP         | SKIP         | 14.5889 ms   | 9.8543 ms    | 15.5481 ms
+Aleatoire  | 256000    | SKIP         | SKIP         | 24.5254 ms   | 14.3439 ms   | 20.6770 ms
+Aleatoire  | 400000    | SKIP         | SKIP         | 31.1814 ms   | 21.0864 ms   | 37.2550 ms
+Aleatoire  | 512000    | SKIP         | SKIP         | 38.5242 ms   | 26.5267 ms   | 47.7256 ms
+Aleatoire  | 800000    | SKIP         | SKIP         | 64.5731 ms   | 43.3359 ms   | 91.9528 ms
+Aleatoire  | 1024000   | SKIP         | SKIP         | 84.2737 ms   | 57.7093 ms   | 125.5714 ms
+Aleatoire  | 2048000   | SKIP         | SKIP         | 177.8421 ms  | 121.8994 ms  | 358.1004 ms
