@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 1280 840" role="img">
+<title>Tableau trié en ordre inverse — temps selon la taille</title>
+<style>text{font-family:Arial,sans-serif;fill:#222} .grid{stroke:#d9dee7;stroke-width:1} .axis{stroke:#303846;stroke-width:1.5} .tick{font-size:12px} .series{fill:none;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}</style>
+<text x="640.0" y="35" text-anchor="middle" font-size="24" font-weight="bold">Tableau trié en ordre inverse</text>
+<text x="640.0" y="64" text-anchor="middle" font-size="15">Temps d’exécution selon N — axes logarithmiques, temps en ms</text>
+<line x1="115.0" y1="105" x2="140.0" y2="105" stroke="#2563eb" stroke-width="3"/>
+<text x="148.0" y="110" font-size="14">Tri bulle</text>
+<line x1="339.0" y1="105" x2="364.0" y2="105" stroke="#f97316" stroke-width="3"/>
+<text x="372.0" y="110" font-size="14">Tri gnome</text>
+<line x1="563.0" y1="105" x2="588.0" y2="105" stroke="#16a34a" stroke-width="3"/>
+<text x="596.0" y="110" font-size="14">Tri rapide</text>
+<line x1="787.0" y1="105" x2="812.0" y2="105" stroke="#dc2626" stroke-width="3"/>
+<text x="820.0" y="110" font-size="14">Tri distribution</text>
+<line x1="1011.0" y1="105" x2="1036.0" y2="105" stroke="#7c3aed" stroke-width="3"/>
+<text x="1044.0" y="110" font-size="14">Tri par tas</text>
+<line class="grid" x1="115" y1="640.00" x2="1235" y2="640.00"/>
+<text class="tick" x="103" y="644.00" text-anchor="end">0,01</text>
+<line class="grid" x1="115" y1="590.50" x2="1235" y2="590.50"/>
+<text class="tick" x="103" y="594.50" text-anchor="end">0,1</text>
+<line class="grid" x1="115" y1="541.00" x2="1235" y2="541.00"/>
+<text class="tick" x="103" y="545.00" text-anchor="end">1</text>
+<line class="grid" x1="115" y1="491.50" x2="1235" y2="491.50"/>
+<text class="tick" x="103" y="495.50" text-anchor="end">10</text>
+<line class="grid" x1="115" y1="442.00" x2="1235" y2="442.00"/>
+<text class="tick" x="103" y="446.00" text-anchor="end">100</text>
+<line class="grid" x1="115" y1="392.50" x2="1235" y2="392.50"/>
+<text class="tick" x="103" y="396.50" text-anchor="end">1 000</text>
+<line class="grid" x1="115" y1="343.00" x2="1235" y2="343.00"/>
+<text class="tick" x="103" y="347.00" text-anchor="end">10 000</text>
+<line class="grid" x1="115" y1="293.50" x2="1235" y2="293.50"/>
+<text class="tick" x="103" y="297.50" text-anchor="end">100 000</text>
+<line class="grid" x1="115" y1="244.00" x2="1235" y2="244.00"/>
+<text class="tick" x="103" y="248.00" text-anchor="end">1 000 000</text>
+<line class="grid" x1="115" y1="194.50" x2="1235" y2="194.50"/>
+<text class="tick" x="103" y="198.50" text-anchor="end">10 000 000</text>
+<line class="grid" x1="115" y1="145.00" x2="1235" y2="145.00"/>
+<text class="tick" x="103" y="149.00" text-anchor="end">100 000 000</text>
+<line class="grid" x1="115.00" y1="145" x2="115.00" y2="640"/>
+<line class="grid" x1="453.23" y1="145" x2="453.23" y2="640"/>
+<line class="grid" x1="791.47" y1="145" x2="791.47" y2="640"/>
+<line class="grid" x1="1129.70" y1="145" x2="1129.70" y2="640"/>
+<line class="axis" x1="115" y1="145" x2="115" y2="640"/>
+<line class="axis" x1="115" y1="640" x2="1235" y2="640"/>
+<line class="axis" x1="115.00" y1="640" x2="115.00" y2="645"/>
+<text class="tick" transform="translate(115.00,660) rotate(-45)" text-anchor="end">1 000</text>
+<line class="axis" x1="351.41" y1="640" x2="351.41" y2="645"/>
+<text class="tick" transform="translate(351.41,660) rotate(-45)" text-anchor="end">5 000</text>
+<line class="axis" x1="453.23" y1="640" x2="453.23" y2="645"/>
+<text class="tick" transform="translate(453.23,660) rotate(-45)" text-anchor="end">10 000</text>
+<line class="axis" x1="555.05" y1="640" x2="555.05" y2="645"/>
+<text class="tick" transform="translate(555.05,660) rotate(-45)" text-anchor="end">20 000</text>
+<line class="axis" x1="624.09" y1="640" x2="624.09" y2="645"/>
+<text class="tick" transform="translate(624.09,660) rotate(-45)" text-anchor="end">32 000</text>
+<line class="axis" x1="689.65" y1="640" x2="689.65" y2="645"/>
+<text class="tick" transform="translate(689.65,660) rotate(-45)" text-anchor="end">50 000</text>
+<line class="axis" x1="725.91" y1="640" x2="725.91" y2="645"/>
+<text class="tick" transform="translate(725.91,660) rotate(-45)" text-anchor="end">64 000</text>
+<line class="axis" x1="791.47" y1="640" x2="791.47" y2="645"/>
+<text class="tick" transform="translate(791.47,660) rotate(-45)" text-anchor="end">100 000</text>
+<line class="axis" x1="827.73" y1="640" x2="827.73" y2="645"/>
+<text class="tick" transform="translate(827.73,660) rotate(-45)" text-anchor="end">128 000</text>
+<line class="axis" x1="893.28" y1="640" x2="893.28" y2="645"/>
+<text class="tick" transform="translate(893.28,660) rotate(-45)" text-anchor="end">200 000</text>
+<line class="axis" x1="929.55" y1="640" x2="929.55" y2="645"/>
+<text class="tick" transform="translate(929.55,660) rotate(-45)" text-anchor="end">256 000</text>
+<line class="axis" x1="995.10" y1="640" x2="995.10" y2="645"/>
+<text class="tick" transform="translate(995.10,660) rotate(-45)" text-anchor="end">400 000</text>
+<line class="axis" x1="1031.36" y1="640" x2="1031.36" y2="645"/>
+<text class="tick" transform="translate(1031.36,660) rotate(-45)" text-anchor="end">512 000</text>
+<line class="axis" x1="1096.92" y1="640" x2="1096.92" y2="645"/>
+<text class="tick" transform="translate(1096.92,660) rotate(-45)" text-anchor="end">800 000</text>
+<line class="axis" x1="1133.18" y1="640" x2="1133.18" y2="645"/>
+<text class="tick" transform="translate(1133.18,660) rotate(-45)" text-anchor="end">1 024 000</text>
+<line class="axis" x1="1235.00" y1="640" x2="1235.00" y2="645"/>
+<text class="tick" transform="translate(1235.00,660) rotate(-45)" text-anchor="end">2 048 000</text>
+<path class="series" d="M 115.00 552.63 L 351.41 482.78 L 453.23 453.95 L 555.05 423.85 L 624.09 403.65 L 689.65 384.05 L 725.91 373.54 L 791.47 354.01 L 827.73 343.66 L 893.28 324.97 L 929.55 314.36 L 995.10 283.29 L 1031.36 275.98 L 1096.92 261.10 L 1133.18 247.55 L 1235.00 222.21" stroke="#2563eb"/>
+<circle cx="115.00" cy="552.63" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="351.41" cy="482.78" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="453.23" cy="453.95" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="555.05" cy="423.85" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="624.09" cy="403.65" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="689.65" cy="384.05" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="725.91" cy="373.54" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="791.47" cy="354.01" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="827.73" cy="343.66" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="893.28" cy="324.97" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="929.55" cy="314.36" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="995.10" cy="283.29" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="1031.36" cy="275.98" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="1096.92" cy="261.10" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="1133.18" cy="247.55" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<circle cx="1235.00" cy="222.21" r="3.5" fill="#2563eb" stroke="white" stroke-width="1"/>
+<path class="series" d="M 115.00 517.29 L 351.41 449.03 L 453.23 418.64 L 555.05 389.31 L 624.09 367.36 L 689.65 349.98 L 725.91 339.52 L 791.47 319.24 L 827.73 310.27 L 893.28 291.04 L 929.55 279.19 L 995.10 254.58 L 1031.36 243.95 L 1096.92 225.40 L 1133.18 217.17 L 1235.00 179.77" stroke="#f97316"/>
+<circle cx="115.00" cy="517.29" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="351.41" cy="449.03" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="453.23" cy="418.64" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="555.05" cy="389.31" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="624.09" cy="367.36" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="689.65" cy="349.98" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="725.91" cy="339.52" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="791.47" cy="319.24" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="827.73" cy="310.27" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="893.28" cy="291.04" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="929.55" cy="279.19" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="995.10" cy="254.58" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="1031.36" cy="243.95" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="1096.92" cy="225.40" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="1133.18" cy="217.17" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<circle cx="1235.00" cy="179.77" r="3.5" fill="#f97316" stroke="white" stroke-width="1"/>
+<path class="series" d="M 115.00 553.48 L 351.41 487.15 L 453.23 457.63 L 555.05 427.49 L 624.09 405.83 L 689.65 388.01 L 725.91 377.73 L 791.47 358.41 L 827.73 348.49 L 893.28 329.27 L 929.55 304.40 L 995.10 293.57 L 1031.36 288.46 L 1096.92 261.33 L 1133.18 258.58 L 1235.00 227.99" stroke="#16a34a"/>
+<circle cx="115.00" cy="553.48" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="351.41" cy="487.15" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="453.23" cy="457.63" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="555.05" cy="427.49" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="624.09" cy="405.83" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="689.65" cy="388.01" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="725.91" cy="377.73" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="791.47" cy="358.41" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="827.73" cy="348.49" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="893.28" cy="329.27" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="929.55" cy="304.40" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="995.10" cy="293.57" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="1031.36" cy="288.46" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="1096.92" cy="261.33" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="1133.18" cy="258.58" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<circle cx="1235.00" cy="227.99" r="3.5" fill="#16a34a" stroke="white" stroke-width="1"/>
+<path class="series" d="M 115.00 600.26 L 351.41 567.84 L 453.23 554.66 L 555.05 540.58 L 624.09 530.08 L 689.65 521.04 L 725.91 515.61 L 791.47 505.71 L 827.73 502.27 L 893.28 490.53 L 929.55 478.31 L 995.10 466.41 L 1031.36 467.08 L 1096.92 452.29 L 1133.18 452.58 L 1235.00 438.97" stroke="#dc2626"/>
+<circle cx="115.00" cy="600.26" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="351.41" cy="567.84" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="453.23" cy="554.66" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="555.05" cy="540.58" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="624.09" cy="530.08" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="689.65" cy="521.04" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="725.91" cy="515.61" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="791.47" cy="505.71" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="827.73" cy="502.27" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="893.28" cy="490.53" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="929.55" cy="478.31" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="995.10" cy="466.41" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="1031.36" cy="467.08" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="1096.92" cy="452.29" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="1133.18" cy="452.58" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<circle cx="1235.00" cy="438.97" r="3.5" fill="#dc2626" stroke="white" stroke-width="1"/>
+<path class="series" d="M 115.00 615.00 L 351.41 577.49 L 453.23 562.30 L 555.05 545.72 L 624.09 534.28 L 689.65 524.92 L 725.91 518.20 L 791.47 508.87 L 827.73 503.31 L 893.28 491.00 L 929.55 475.52 L 995.10 467.41 L 1031.36 468.44 L 1096.92 452.20 L 1133.18 453.94 L 1235.00 437.72" stroke="#7c3aed"/>
+<circle cx="115.00" cy="615.00" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="351.41" cy="577.49" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="453.23" cy="562.30" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="555.05" cy="545.72" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="624.09" cy="534.28" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="689.65" cy="524.92" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="725.91" cy="518.20" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="791.47" cy="508.87" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="827.73" cy="503.31" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="893.28" cy="491.00" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="929.55" cy="475.52" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="995.10" cy="467.41" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="1031.36" cy="468.44" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="1096.92" cy="452.20" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="1133.18" cy="453.94" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<circle cx="1235.00" cy="437.72" r="3.5" fill="#7c3aed" stroke="white" stroke-width="1"/>
+<text x="640.0" y="755" text-anchor="middle" font-size="12">Les temps sont exprimés en millisecondes.</text>
+<text x="675.0" y="805" text-anchor="middle" font-size="16">Taille du tableau N</text>
+<text transform="translate(25,392.5) rotate(-90)" text-anchor="middle" font-size="16">Temps (ms, échelle logarithmique)</text>
+</svg>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapport expérimental — algorithmes de tri (TP4)</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1f2937;
+    --muted: #526174;
+    --line: #d7dee8;
+    --panel: #f3f6fa;
+    --accent: #165d9c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #edf1f6;
+    color: var(--ink);
+    font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+  }
+  main {
+    max-width: 1000px;
+    margin: 32px auto;
+    padding: 48px 56px;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(20, 35, 55, .08);
+  }
+  h1, h2, h3 { line-height: 1.25; }
+  h1 {
+    margin-top: 0;
+    padding-bottom: 16px;
+    border-bottom: 3px solid var(--accent);
+    font-size: 2rem;
+  }
+  h2 {
+    margin-top: 38px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.45rem;
+  }
+  h3 { margin-top: 26px; font-size: 1.1rem; }
+  p, li { color: var(--ink); }
+  .lead, .note {
+    padding: 16px 20px;
+    border-left: 4px solid var(--accent);
+    background: var(--panel);
+  }
+  .lead { font-size: 1.08rem; }
+  .muted { color: var(--muted); }
+  table {
+    width: 100%;
+    margin: 18px 0 24px;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    text-align: left;
+  }
+  th { background: var(--panel); }
+  .results td:not(:first-child), .results th:not(:first-child) {
+    text-align: right;
+    white-space: nowrap;
+  }
+  figure { margin: 26px 0 34px; }
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+  }
+  figcaption { margin-top: 8px; color: var(--muted); }
+  code {
+    padding: 2px 5px;
+    border-radius: 4px;
+    background: var(--panel);
+    font-family: Consolas, monospace;
+  }
+  pre {
+    padding: 14px 18px;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--panel);
+  }
+  @media (max-width: 700px) {
+    main { margin: 0; padding: 28px 20px; }
+    body { font-size: 15px; }
+    .results { font-size: .83rem; }
+    .results th, .results td { padding: 7px 5px; }
+  }
+  @media print {
+    body { background: #fff; }
+    main { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+    h2, h3, figure, table { break-inside: avoid; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Rapport expérimental — algorithmes de tri (TP4)</h1>
+
+  <h2>1. Ordinateur utilisé et durée des essais</h2>
+  <p>Les mesures ont été réalisées sur mon ordinateur portable :</p>
+  <table>
+    <thead><tr><th>Composant</th><th>Caractéristique</th></tr></thead>
+    <tbody>
+      <tr><td>Processeur</td><td>Intel Core i5-8365U, 1,60 GHz</td></tr>
+      <tr><td>Cœurs / processeurs logiques</td><td>4 / 8</td></tr>
+      <tr><td>Mémoire vive</td><td>7,81 GiB</td></tr>
+      <tr><td>Système</td><td>Windows 11 Pro</td></tr>
+    </tbody>
+  </table>
+  <p class="lead">Le temps total pour exécuter les essais sur l'ensemble des données, de
+  <code>N = 1 000</code> à <code>N = 2 048 000</code>, a été d'environ
+  <strong>12 à 14 heures</strong>. Il s'agit du temps global observé pour les différentes
+  exécutions, et non de la somme des seuls temps de tri inscrits dans les CSV.</p>
+  <p class="muted">Les résultats caractérisent cette machine et ces conditions d'exécution.
+  Ils ne constituent pas une mesure universelle des performances des algorithmes.</p>
+
+  <h2>2. Données et déroulement des tests</h2>
+  <p>Les essais portent sur <strong>48 fichiers</strong> : 16 tailles et trois formes de
+  tableau pour chaque taille.</p>
+  <ul>
+    <li><code>tree</code> : tableau déjà trié;</li>
+    <li><code>inverse</code> : tableau trié en ordre inverse;</li>
+    <li><code>random</code> : tableau dans un ordre aléatoire.</li>
+  </ul>
+  <p>Les données étaient déjà disponibles; mon travail consistait à lancer les algorithmes
+  et à relever leurs temps.</p>
+
+  <h3>Exécution en deux étapes</h3>
+  <ol>
+    <li><strong> tailles plus légères.</strong> Les cinq algorithmes ont été exécutés
+    jusqu'à <code>N = 100 000</code>. Pour les tailles supérieures, le tri à bulle et le tri
+    gnome ont été ignorés, ainsi que le tri rapide sur les tableaux déjà trié et inversé.
+    Le tri rapide sur les tableaux aléatoires, le tri par distribution et le tri par tas ont
+    continué.</li>
+    <li><strong> grandes tailles restantes.</strong> J'ai ensuite lancé séparément
+    les tailles supérieures à <code>100 000</code>, jusqu'à <code>2 048 000</code>. Les
+    résultats ont été enregistrés dans des CSV distincts afin de conserver ceux des tailles les plus légères.</li>
+  </ol>
+  <p>Cette organisation permettait d'obtenir rapidement des mesures sur les tailles légères,
+  puis de consacrer une exécution séparée aux mesures plus longues. Les temps détaillés par
+  algorithme, taille et cas sont enregistrés dans les CSV.</p>
+  <p>Le chronomètre mesure l'appel au tri; le chargement du fichier, la copie du tableau et
+  la vérification du résultat sont hors de cet intervalle. Les grands temps des tris
+  quadratiques n'ont généralement été mesurés qu'une seule fois.</p>
+
+  <h2>3. Graphiques et observations</h2>
+  <p>Chaque graphique compare les cinq algorithmes pour une forme de tableau. Les deux axes
+  sont logarithmiques et le temps est exprimé en millisecondes. Cette échelle permet de voir
+  simultanément des temps qui varient de quelques microsecondes à plusieurs heures.</p>
+
+  <h3>Résultats à <code>N = 2 048 000</code></h3>
+  <table class="results">
+    <thead>
+      <tr>
+        <th>Cas</th><th>Tri à bulle</th><th>Tri gnome</th><th>Tri rapide</th>
+        <th>Tri distribution</th><th>Tri par tas</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Déjà trié</td><td>37 min 34 s</td><td>5,1 ms</td><td>40 min 7 s</td><td>121 ms</td><td>123 ms</td></tr>
+      <tr><td>Inversé</td><td>45 min 55 s</td><td>5 h 30 min 41 s</td><td>35 min 6 s</td><td>115 ms</td><td>122 ms</td></tr>
+      <tr><td>Aléatoire</td><td>1 h 26 min 32 s</td><td>1 h 38 min 9 s</td><td>169 ms</td><td>112 ms</td><td>291 ms</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Remarques sur les courbes</h3>
+  <ul>
+    <li><strong>Tableau déjà trié :</strong> le tri gnome est très rapide, car il avance sans
+    devoir revenir en arrière. Le tri à bulle reste lent, car cette implémentation continue
+    ses parcours même quand les éléments sont déjà dans l'ordre. Le tri rapide est également
+    lent : son pivot est le dernier élément, ce qui produit des partitions très déséquilibrées
+    sur cette entrée.</li>
+    <li><strong>Tableau inversé :</strong> c'est le cas le plus défavorable au tri gnome dans
+    les mesures : environ <strong>5 h 30</strong> à <code>N = 2 048 000</code>. Le tri rapide
+    rencontre lui aussi son mauvais cas à cause du pivot choisi. Les tris par distribution
+    et par tas restent autour d'un dixième de seconde.</li>
+    <li><strong>Tableau aléatoire :</strong> les tris à bulle et gnome prennent encore plus
+    d'une heure à la plus grande taille. Le tri rapide est beaucoup plus efficace sur cette
+    entrée (<strong>169 ms</strong>), tandis que les tris par distribution et par tas restent
+    sous <strong>0,3 s</strong>.</li>
+  </ul>
+  <p>Les courbes illustrent ainsi que la forme des données influence fortement le tri gnome
+  et le tri rapide avec cette implémentation. Les tris par distribution et par tas sont plus
+  réguliers sur les trois cas; le tri par tas est toutefois plus lent sur le cas aléatoire
+  que sur les deux tableaux ordonnés.</p>
+
+  <h3>Tableau déjà trié</h3>
+  <figure>
+    <img src="./graphique_cas_trie.svg" alt="Comparaison des algorithmes sur un tableau déjà trié">
+    <figcaption>Temps de tri sur les données déjà ordonnées; les deux axes sont logarithmiques.</figcaption>
+  </figure>
+  <h3>Tableau trié en ordre inverse</h3>
+  <figure>
+    <img src="./graphique_cas_inverse.svg" alt="Comparaison des algorithmes sur un tableau inversé">
+    <figcaption>Temps de tri sur les données ordonnées en sens inverse.</figcaption>
+  </figure>
+  <h3>Tableau aléatoire</h3>
+  <figure>
+    <img src="./graphique_cas_aleatoire.svg" alt="Comparaison des algorithmes sur un tableau aléatoire">
+    <figcaption>Temps de tri sur les données dans un ordre aléatoire.</figcaption>
+  </figure>
+
+  <h2>Limites de l'expérience</h2>
+  <ul>
+    <li>Les temps ont été relevés sur un seul ordinateur; ils peuvent varier selon le
+    processeur, la mémoire, l'alimentation, la température et les autres activités du système.</li>
+    <li>Les mesures des tris très longs ont peu de répétitions. Les petites valeurs en
+    microsecondes sont également sensibles aux variations de mesure.</li>
+    <li>Le tri rapide utilise le dernier élément comme pivot. Son comportement défavorable
+    sur les tableaux triés et inversés est propre à ce choix d'implémentation et ne représente
+    pas tous les tris rapides.</li>
+  </ul>
+
+  <h2>Régénérer les graphiques</h2>
+  <p>Depuis la racine du dépôt, exécuter :</p>
+  <pre><code>python .\TP4_algoDeTri\docs\generer_graphiques.py</code></pre>
+  <p>Le script combine les résultats du Mode 1 pour <code>N &lt;= 100 000</code> et ceux
+  du Mode 4 pour les tailles supérieures, puis produit les trois graphiques SVG.</p>
+</main>
+</body>
+</html>

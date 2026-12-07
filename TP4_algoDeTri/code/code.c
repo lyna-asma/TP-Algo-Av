@@ -188,18 +188,14 @@ void triDistribution(int T[], int n)
         // changer la base maintenant
         position++;
 
-        // BOUCLE 6 calculer 10 puis position on utilisant une boucle
-
-        // ici on verifie esq on a pas atteint la position maximale
-        // cele qu on a extrait a partir de la base max du nombre maximal du tableau
-        int puissance = 1; // 10 puis 0
+        // Arreter quand le maximum n'a plus de chiffre dans la position suivante.
+        // Cette division evite le debordement de 10^position pour les grands entiers.
+        int resteMax = max;
         for (int j = 0; j < position; j++)
         {
-            puissance *= 10;
+            resteMax /= 10;
         }
-
-        // on s arrete lorsque le 10 puis position depasse le maximum donc on est dans une base qu'aucun element du tableau possede
-        if (puissance > max)
+        if (resteMax == 0)
             break;
 
     } while (1);
